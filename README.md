@@ -8,6 +8,7 @@ Curated list of awesome mac apps
 - [Fission](http://rogueamoeba.com/fission/) - lossless audio editing. 
 - [Mindnode](http://mindnode.com/) - is a great way to visualize ideas and brainstorm.  A good way to connect the dots.
 - [PageLayers](http://www.pagelayers.com/) - is an app that will take a webpage and convert it into a layered PSD file.
+- [Refto](https://refto.one) - local-first reference library for macOS (images, videos, audio, PDFs, web pages) with on-device AI visual, semantic, color, and OCR search.
 - [Sketch](http://www.bohemiancoding.com/sketch/) - lightweight web mock-up tool. 
 - [VLC](http://www.videolan.org/vlc/index.html) - open source multimedia and video player. 
 - [Writer Pro](http://writer.pro/) - is a minimalist notetaking and distraction free writing tool. 
