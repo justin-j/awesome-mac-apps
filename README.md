@@ -9,6 +9,7 @@ Curated list of awesome mac apps
 - [Mindnode](http://mindnode.com/) - is a great way to visualize ideas and brainstorm.  A good way to connect the dots.
 - [PageLayers](http://www.pagelayers.com/) - is an app that will take a webpage and convert it into a layered PSD file.
 - [Sketch](http://www.bohemiancoding.com/sketch/) - lightweight web mock-up tool. 
+- [Kite (kite.new)](https://kite.new/download) - design tool for macOS where people and AI agents edit the same file. 
 - [VLC](http://www.videolan.org/vlc/index.html) - open source multimedia and video player. 
 - [Writer Pro](http://writer.pro/) - is a minimalist notetaking and distraction free writing tool. 
 - [xScope](http://xscopeapp.com/) - is engineered for measuring, inspecting, and fine tuning graphics.
