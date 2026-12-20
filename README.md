@@ -28,6 +28,7 @@ Curated list of awesome mac apps
 - [SuperDuper!](http://www.shirt-pocket.com/SuperDuper/SuperDuperDescription.html) - is a great hard drive cloning and system recovery tool.
 - [Transmit](http://panic.com/transmit/) - makes transferring files between servers and cloud services an effortless process.  This is a great app for integrating with AWS. 
 - [Pareto Security](https://github.com/paretoSecurity/pareto-mac/) - a MenuBar app to automatically audit your Mac for basic security hygiene.
+- [ReMynd](https://remyndai.com) - Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
 
 
 
