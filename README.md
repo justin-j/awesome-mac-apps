@@ -25,6 +25,7 @@ Curated list of awesome mac apps
 - [ExpanDrive](http://www.expandrive.com/) - is a good way to connect to S3, Google Drive, Dropbox, Box, OneDrive etc. without installing all the standalone apps. 
 - [iStat Menus](http://bjango.com/mac/istatmenus/) - is a system monitor that lives in your menubar. Useful for monitoring network traffic and speed, hard drive and cpu status, and apps using significant energy. 
 - [MacDropAny](http://www.zibity.com/macdropany.html) - allows you to sync local and external folders with symbolic links to services like Dropbox.
+- [MacAwake](https://macawake.cc/) - keeps your Mac awake while long tasks run, with a timer for the open-lid case and closed-lid operation on its Pro tier.
 - [SuperDuper!](http://www.shirt-pocket.com/SuperDuper/SuperDuperDescription.html) - is a great hard drive cloning and system recovery tool.
 - [Transmit](http://panic.com/transmit/) - makes transferring files between servers and cloud services an effortless process.  This is a great app for integrating with AWS. 
 - [Pareto Security](https://github.com/paretoSecurity/pareto-mac/) - a MenuBar app to automatically audit your Mac for basic security hygiene.
