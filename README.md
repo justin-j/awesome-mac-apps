@@ -4,6 +4,7 @@ Curated list of awesome mac apps
 ## Creative and Ideas
 
 - [Audio Hijack](http://rogueamoeba.com/audiohijack/) - records audio from essentially any device.
+- [Aloud](https://aloudapp.app) - Native Mac app that reads selected text, PDFs, screenshots and web articles aloud, with a sentence highlight.
 - [Camtasia](http://www.techsmith.com/camtasia.html) - is a screen recorder with some light duty video editing tools. 
 - [Fission](http://rogueamoeba.com/fission/) - lossless audio editing. 
 - [Mindnode](http://mindnode.com/) - is a great way to visualize ideas and brainstorm.  A good way to connect the dots.
